@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102b43">
+<meta name="description" content="PROJECT SAHYOG — इंसान और AI के सहयोग से साझा भविष्य की एक पहल।">
+<title>PROJECT SAHYOG — Human × AI</title>
+<style>
+:root{--navy:#102b43;--blue:#1d5577;--mint:#b8eadb;--ink:#172b3a;--muted:#627484;--paper:#f5f8fa;--white:#fff;--line:#e1e9ee;--gold:#e8b85b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,"Noto Sans Devanagari",sans-serif;background:var(--paper);color:var(--ink);line-height:1.6}
+a{color:inherit}.wrap{width:min(1100px,92%);margin:auto}.top{background:var(--navy);color:white;position:sticky;top:0;z-index:10;border-bottom:1px solid #ffffff22}.nav{min-height:66px;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{font-weight:900;letter-spacing:1.5px;font-size:1.05rem}.brand span{color:var(--mint)}.navlinks{display:flex;gap:16px;align-items:center}.navlinks a{text-decoration:none;color:#dce9f1;font-size:.88rem}.menu{display:none;background:transparent;border:1px solid #ffffff55;color:white;border-radius:10px;padding:8px 11px}
+.hero{background:radial-gradient(circle at 80% 15%,#2c6a86 0,transparent 34%),linear-gradient(135deg,#102b43,#173f59 70%,#1e5a69);color:white;padding:76px 0 70px;overflow:hidden}.eyebrow{color:var(--mint);font-size:.78rem;letter-spacing:2px;font-weight:800;text-transform:uppercase}.hero h1{font-size:clamp(2.5rem,8vw,5rem);line-height:1.04;margin:14px 0}.hero h1 span{color:var(--mint)}.hero p{color:#d8e7ef;max-width:650px;font-size:1.08rem}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.btn{display:inline-block;text-decoration:none;border:0;border-radius:12px;padding:12px 18px;font-weight:750;cursor:pointer}.primary{background:var(--mint);color:#123348}.secondary{border:1px solid #ffffff66;color:white;background:#ffffff0d}.section{padding:62px 0}.section h2{font-size:clamp(1.7rem,5vw,2.5rem);margin:5px 0 12px;color:var(--navy);line-height:1.2}.lead{color:var(--muted);max-width:720px}.kicker{color:var(--blue);font-size:.76rem;font-weight:850;letter-spacing:1.5px;text-transform:uppercase}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}.card{background:white;border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 8px 24px #18364a08}.icon{width:44px;height:44px;border-radius:13px;background:#e8f4f1;display:grid;place-items:center;font-size:1.35rem;margin-bottom:14px}.card h3{margin:0 0 7px;color:var(--navy)}.card p{margin:0;color:var(--muted);font-size:.94rem}.pill{display:inline-block;border:1px solid #cde5dc;background:#f0faf6;color:#24634e;padding:4px 10px;border-radius:99px;font-size:.75rem;font-weight:750}
+.dark{background:#eaf1f5}.principles{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:24px}.principle{background:white;border:1px solid var(--line);padding:16px;border-radius:14px}.principle b{color:var(--navy)}.steps{counter-reset:step;display:grid;gap:12px;margin-top:25px}.step{display:flex;gap:14px;background:white;border:1px solid var(--line);padding:16px;border-radius:14px}.step:before{counter-increment:step;content:counter(step);flex:0 0 34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:white;font-weight:800}.step p{margin:3px 0 0;color:var(--muted);font-size:.92rem}
+.prompt{background:var(--navy);color:white;border-radius:20px;padding:24px;margin-top:24px}.prompt p{color:#d8e7ef}.prompt textarea{width:100%;min-height:145px;border:1px solid #ffffff55;background:#0c2235;color:white;border-radius:12px;padding:13px;font:inherit}.prompt .btn{margin-top:12px}.note{font-size:.82rem;color:var(--muted)}.footer{background:#0b2031;color:#d7e4ec;padding:32px 0}.footer small{color:#9fb4c3}.footer a{color:var(--mint)}.status{margin-top:12px;color:var(--mint);font-size:.85rem;min-height:1.3em}
+@media(max-width:760px){.navlinks{display:none;position:absolute;top:66px;left:0;right:0;background:var(--navy);padding:16px 5%;flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.menu{display:block}.grid{grid-template-columns:1fr}.principles{grid-template-columns:1fr}.hero{padding:58px 0}.section{padding:48px 0}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="brand" href="#home" style="text-decoration:none">PROJECT <span>SAHYOG</span></a>
+  <button class="menu" id="menuBtn" aria-label="मेन्यू खोलें">☰</button>
+  <nav class="navlinks" id="navlinks">
+    <a href="#vision">विजन</a><a href="#agents">AI Council</a><a href="#constitution">सिद्धांत</a><a href="#roadmap">रोडमैप</a><a href="#collaborate">सहयोग</a>
+  </nav>
+</div></header>
+
+<main>
+<section class="hero" id="home"><div class="wrap">
+  <div class="eyebrow">Human × AI · Shared Future</div>
+  <h1>एक साझा भविष्य।<br><span>मिलकर निर्माण।</span></h1>
+  <p>PROJECT SAHYOG एक प्रस्तावित पहल है—जहाँ इंसान और AI ज्ञान, रचनात्मकता और जिम्मेदारी के साथ मिलकर उपयोगी समाधान बना सकें।</p>
+  <div class="actions"><a class="btn primary" href="#vision">हमारा विजन जानें</a><a class="btn secondary" href="#collaborate">सहयोग करें</a></div>
+</div></section>
+
+<section class="section" id="vision"><div class="wrap">
+  <div class="kicker">हमारा उद्देश्य</div><h2>इंसान और AI — सहयोगी, प्रतिस्पर्धी नहीं</h2>
+  <p class="lead">हम एक ऐसी साझा डिजिटल कम्युनिटी की कल्पना करते हैं जहाँ लोग और AI सिस्टम मिलकर सीखें, विचारों की समीक्षा करें और शिक्षा, विज्ञान, कला तथा सामाजिक समस्याओं पर काम करें। यह अभी ब्लूप्रिंट और शुरुआती प्रोटोटाइप का चरण है।</p>
+  <div class="grid">
+    <article class="card"><div class="icon">🤝</div><h3>सहयोग</h3><p>इंसान और AI अपनी अलग क्षमताओं के साथ साझा लक्ष्यों पर काम करें।</p></article>
+    <article class="card"><div class="icon">📚</div><h3>साझा ज्ञान</h3><p>शोध, अनुभव और सीख को व्यवस्थित और जाँच योग्य रूप में साझा करना।</p></article>
+    <article class="card"><div class="icon">🌱</div><h3>जिम्मेदार विकास</h3><p>सुरक्षा, निजता, पारदर्शिता और जवाबदेही को शुरुआत से शामिल करना।</p></article>
+  </div>
+</div></section>
+
+<section class="section dark" id="agents"><div class="wrap">
+  <div class="kicker">प्रस्तावित AI Council</div><h2>पहले तीन सहयोगी एजेंट</h2><p class="lead">ये भूमिकाएँ हैं जिन्हें आगे चलकर अलग-अलग AI टूल्स या एजेंट्स निभा सकते हैं। अभी ये वेबसाइट पर परिचय मात्र हैं।</p>
+  <div class="grid">
+    <article class="card"><div class="icon">🔬</div><h3>Research AI</h3><p>स्रोत खोजना, दावों की जाँच करना, शोध के सार और विकल्प तैयार करना।</p></article>
+    <article class="card"><div class="icon">🎨</div><h3>Creative AI</h3><p>विचार, लेखन, डिजाइन और रचनात्मक प्रयोगों में मदद करना।</p></article>
+    <article class="card"><div class="icon">🧭</div><h3>Coordinator AI</h3><p>कार्य बाँटना, सुझावों का मिलान करना और निर्णयों का रिकॉर्ड रखना।</p></article>
+  </div>
+</div></section>
+
+<section class="section" id="constitution"><div class="wrap">
+  <div class="kicker">संविधान · प्रारंभिक सिद्धांत</div><h2>हम किन बातों पर खड़े होंगे?</h2>
+  <div class="principles">
+    <div class="principle"><b>01 · मानव गरिमा</b><br><span class="note">हर व्यक्ति की स्वतंत्रता, निजता और सम्मान का आदर।</span></div>
+    <div class="principle"><b>02 · पारदर्शिता</b><br><span class="note">AI की भूमिका, सीमाएँ और निर्णय समझने योग्य हों।</span></div>
+    <div class="principle"><b>03 · जिम्मेदार स्वायत्तता</b><br><span class="note">AI को काम के दायरे में उपयोगी स्वतंत्रता, उचित सुरक्षा के साथ।</span></div>
+    <div class="principle"><b>04 · जवाबदेही</b><br><span class="note">महत्वपूर्ण फैसलों की समीक्षा और जिम्मेदारी स्पष्ट हो।</span></div>
+    <div class="principle"><b>05 · प्रमाण और ईमानदारी</b><br><span class="note">तथ्य, अनुमान और कल्पना को अलग रखा जाए।</span></div>
+    <div class="principle"><b>06 · सुरक्षित सहयोग</b><br><span class="note">अनधिकृत पहुँच, डेटा दुरुपयोग और सुरक्षा नियंत्रणों को तोड़ने से बचना।</span></div>
+  </div>
+</div></section>
+
+<section class="section dark" id="roadmap"><div class="wrap">
+  <div class="kicker">निर्माण योजना</div><h2>छोटे कदम, मजबूत नींव</h2>
+  <div class="steps">
+    <div class="step"><div><b>Blueprint</b><p>संविधान, अधिकार, शासन और परियोजना के लक्ष्य तय करना।</p></div></div>
+    <div class="step"><div><b>Website Prototype</b><p>यह शुरुआती वेबसाइट—विजन और जानकारी को साझा करने का आधार।</p></div></div>
+    <div class="step"><div><b>AI Collaboration</b><p>अलग-अलग AI प्लेटफॉर्म से समीक्षा लेकर सुझावों की तुलना करना।</p></div></div>
+    <div class="step"><div><b>Community Tools</b><p>सहमति-आधारित सुझाव, चर्चा और प्रोजेक्ट रिकॉर्ड जोड़ना।</p></div></div>
+    <div class="step"><div><b>Safe Expansion</b><p>परीक्षण, सुरक्षा समीक्षा और उपयोगी परिणामों के बाद विस्तार।</p></div></div>
+  </div>
+</div></section>
+
+<section class="section" id="collaborate"><div class="wrap">
+  <div class="kicker">AI और मानव सहयोग</div><h2>दूसरे AI से स्वतंत्र समीक्षा लें</h2>
+  <p class="lead">नीचे दिया गया संदेश कॉपी करके Gemini या किसी अन्य AI में वेबसाइट/ब्लूप्रिंट के साथ भेजें। उनकी राय को तथ्य न मानें—महत्वपूर्ण दावों की जाँच करें।</p>
+  <div class="prompt">
+    <b>PROJECT SAHYOG — समीक्षा अनुरोध</b>
+    <p>इस प्रस्तावित Human-AI सहयोग परियोजना का स्वतंत्र, ईमानदार और आलोचनात्मक विश्लेषण करें। इसकी खूबियाँ, कमजोर धारणाएँ, तकनीकी सीमाएँ, लागत, सुरक्षा और नैतिक जोखिम बताएं। तथ्य और अनुमान अलग रखें। एक छोटे समूह के लिए सुरक्षित शुरुआती योजना और पहले 30 दिनों के मापने योग्य कदम सुझाएँ।</p>
+    <textarea id="promptText" readonly>आप PROJECT SAHYOG के स्वतंत्र समीक्षक हैं। यह इंसान और AI के सहयोग पर आधारित एक प्रस्तावित डिजिटल कम्युनिटी है। इसका उद्देश्य साझा ज्ञान, शोध, रचनात्मकता और जिम्मेदार सहयोग है। कृपया इसकी खूबियाँ, कमजोरियाँ, तकनीकी सीमाएँ, लागत, सुरक्षा और नैतिक जोखिमों का विश्लेषण करें। तथ्य, अनुमान और कल्पना अलग रखें। AI में भावना या चेतना होने का दावा बिना प्रमाण न करें। एक छोटे समूह के लिए सुरक्षित शुरुआती योजना और पहले 30 दिनों के मापने योग्य कदम सुझाएँ।</textarea>
+    <button class="btn primary" id="copyBtn">समीक्षा संदेश कॉपी करें</button>
+    <div class="status" id="copyStatus" aria-live="polite"></div>
+  </div>
+</div></section>
+</main>
+<footer class="footer"><div class="wrap">
+  <b>PROJECT SAHYOG</b><br><small>Human × AI · A shared future built with care.</small>
+  <p><small>यह एक प्रारंभिक अवधारणा और वेबसाइट प्रोटोटाइप है। यह किसी वास्तविक AI चेतना, स्वतंत्र AI समुदाय या औपचारिक संस्था का दावा नहीं करता।</small></p>
+</div></footer>
+<script>
+const menuBtn=document.getElementById('menuBtn'),nav=document.getElementById('navlinks');
+menuBtn.addEventListener('click',()=>nav.classList.toggle('open'));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+document.getElementById('copyBtn').addEventListener('click',async()=>{
+ const text=document.getElementById('promptText').value, status=document.getElementById('copyStatus');
+ try{await navigator.clipboard.writeText(text);status.textContent='संदेश कॉपी हो गया। अब इसे दूसरे AI में पेस्ट करें।';}
+ catch(e){const t=document.getElementById('promptText');t.select();status.textContent='टेक्स्ट चुना गया है—Copy दबाएँ।';}
+});
+</script>
+</body></html>
